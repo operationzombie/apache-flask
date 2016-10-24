@@ -3,3 +3,5 @@ config.pyc
 db.pyc
 port_listener.pyc
 controller.pyc
+config.bat
+node_modules
