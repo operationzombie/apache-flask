@@ -116,7 +116,7 @@
     "url": "git://github.com/almende/vis.git"
   },
   "scripts": {
-    "build": "gulp",
+    "build": "node init && gulp",
     "test": "mocha",
     "watch": "gulp watch",
     "watch-dev": "gulp watch --bundle"
